@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oligopod.github.io/sitemap.xml
