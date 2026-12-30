@@ -28,8 +28,8 @@ h3{font:normal 1.38rem/1.25 Georgia,serif;margin:0 0 .55rem}
 .columns{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem 2rem;font-size:1rem}
 .columns p,section p:last-child{margin:0}
 .columns p{margin-bottom:.5rem}
-.heading{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
-.heading h2{margin:0}
+section h2{margin-bottom:1.3rem}
+.more{display:block;width:fit-content;margin-top:1.25rem}
 @media(max-width:800px){.columns{grid-template-columns:1fr;gap:1.25rem}h3{margin-bottom:.25rem}}
 @media(max-width:680px){header h2{font-size:1.8rem}header{grid-template-columns:1fr;padding:1.75rem 0}header figure{grid-column:1;grid-row:2;margin:1.25rem auto 0;max-width:22rem}nav{gap:.5rem 1rem}}
 </style>
@@ -62,10 +62,7 @@ h3{font:normal 1.38rem/1.25 Georgia,serif;margin:0 0 .55rem}
   </figure>
 </header>
 <section>
-  <div class="heading">
-    <h2>Explore a case study</h2>
-    <a href="/ioverse/case-studies.html">Browse all case studies →</a>
-  </div>
+  <h2>Explore a case study</h2>
   <div class="columns">
     <article>
       <h3><a href="/antitrust/reference/motorOil.html">Pennzoil and Quaker State</a></h3>
@@ -80,12 +77,10 @@ h3{font:normal 1.38rem/1.25 Georgia,serif;margin:0 0 .55rem}
       <p>Would selling only collection routes or only disposal facilities protect customers in Chattanooga? <a href="/ioverse/experiments/case-replication/republic.html">All five model specifications</a> still predict consumer harm under either remedy.</p>
     </article>
   </div>
+  <a class="more" href="/ioverse/case-studies.html">Browse all case studies →</a>
 </section>
 <section id="validation">
-  <div class="heading">
-    <h2>How we check the results</h2>
-    <a href="/ioverse/lean/Evidence.html">Trace a result from proof to code →</a>
-  </div>
+  <h2>How we check the results</h2>
   <div class="columns">
     <div>
       <h3><a href="/ioverse/lean/">Economic proofs</a></h3>
@@ -100,14 +95,13 @@ h3{font:normal 1.38rem/1.25 Georgia,serif;margin:0 0 .55rem}
       <p>We reconstruct results from case data and vary key assumptions to see which conclusions hold up. For example, the bank data alone cannot tell us how customers would value a merged account.</p>
     </div>
   </div>
+  <a class="more" href="/ioverse/lean/Evidence.html">Trace a result from proof to code →</a>
 </section>
 <section>
-  <div class="heading">
-    <h2>Choose a package</h2>
-    <a href="/ioverse/#choose-a-package">Worked examples by package →</a>
-  </div>
+  <h2>Choose a package</h2>
   <p>Start with <a href="/antitrust/">antitrust</a> for mergers between competitors or use the <a href="/competitiontoolbox/articles/gui-to-r-merger.html">competitiontoolbox app</a> to explore a merger interactively.</p>
   <p>Explore tacit collusion with <a href="/coordination/">coordination</a>, tariffs with <a href="/trade/">trade</a> or supply chains with <a href="/vertical/">vertical</a>. Use <a href="/financial/">financial</a> to account for debt and <a href="/antitrustBayes/">antitrustBayes</a> to measure uncertainty about demand and how firms compete.</p>
+  <a class="more" href="/ioverse/#choose-a-package">Worked examples by package →</a>
 </section>
 </main>
 <footer>
