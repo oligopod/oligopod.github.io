@@ -1,81 +1,17 @@
 # Oligopod
 
-> The ioverse is a collection of seven open-source R packages for industrial organization. Fit a baseline market, change ownership, costs or policy, and compare prices, quantities, profits and welfare. Install the individual packages you need.
+> Oligopod develops the ioverse, seven open-source R packages for studying how mergers, trade policy and other changes to markets affect prices, quantities, profits and welfare.
 
-## Getting started
+## Start here
 
-- [Choose a package](https://oligopod.github.io/ioverse/#choose-a-package) by economic question.
-- [Install from R-universe](https://oligopod.github.io/ioverse/#install-from-r-universe) in a fresh R session.
-- [First merger in R](https://oligopod.github.io/antitrust/articles/Workflow.md) — In antitrust, calibrate() fits the market, counterfactual() describes a change and simulate() solves for the new equilibrium. Check fitted margins and convergence before interpreting changes.
-- [Case studies](https://oligopod.github.io/ioverse/case-studies.html) — Start with [Pennzoil and Quaker State](https://oligopod.github.io/antitrust/reference/motorOil.md). Compare simulated price effects with the study’s retrospective estimates for both merging and rival brands. Both simulations use Bertrand competition and PCAIDS demand. They differ in which brand’s own-price elasticity is used to fit demand. The example reports percentages relative to store brands. The stored `effect` is a log change. Distinguish historical deals from hypothetical changes in ownership.
-- [Full ioverse index](https://oligopod.github.io/ioverse/llms.txt) — Package documentation, case data and checks.
+- [Full ioverse index](https://oligopod.github.io/ioverse/llms.txt) — Find package guides, data, worked cases and independent checks by economic question.
+- [Choose a package](https://oligopod.github.io/ioverse/#choose-a-package) — Match a question to a model and a first example.
+- [Install from R-universe](https://oligopod.github.io/ioverse/#install-from-r-universe) — Install only the packages you need.
+- [Simulate a merger in R](https://oligopod.github.io/antitrust/articles/Workflow.md) — Fit a market, change ownership, solve and check the result.
 
-## Package documentation
+## Interpret an estimate
 
-- [antitrust](https://oligopod.github.io/antitrust/llms.txt) — Horizontal mergers, entry, exit and repositioning.
-- [coordination](https://oligopod.github.io/coordination/llms.txt) — Coordinated pricing and incentives to deviate.
-- [trade](https://oligopod.github.io/trade/llms.txt) — Tariffs, quotas and subsidies.
-- [vertical](https://oligopod.github.io/vertical/llms.txt) — Linked markets, bargaining and divestitures.
-- [financial](https://oligopod.github.io/financial/llms.txt) — Debt, liquidity and default risk.
-- [antitrustBayes](https://oligopod.github.io/antitrustBayes/llms.txt) — Uncertainty about demand and conduct.
-- [competitiontoolbox](https://oligopod.github.io/competitiontoolbox/llms.txt) — Interactive merger and trade policy analysis.
-
-## Validation
-
-- [Economic proofs](https://oligopod.github.io/ioverse/lean/) — Check the assumptions behind selected results.
-- [Evidence guide](https://oligopod.github.io/ioverse/lean/Evidence.html) — Trace a result from derivation to package code, numerical check and worked example.
-- [Numerical checks](https://oligopod.github.io/ioverse/ci/#numerical-checks) — Test whether the implementation recovers known results.
-- [Independent replications](https://oligopod.github.io/ioverse/experiments/case-replication/) — Reconstruct six estimates and test sensitivity. Report the baseline, units, changed assumption and comparison benchmark with each estimate.
-
-## Related examples
-
-- [Bank merger with supplied parameters](https://oligopod.github.io/antitrustBayes/articles/pnb-merger.md) — Uses the Philadelphia banking data from antitrust with a different outside share.
-- [Beer tariffs](https://oligopod.github.io/trade/articles/Reference.md) — Uses the beer data from antitrust for a tariff experiment.
-- [From the app to R](https://oligopod.github.io/competitiontoolbox/articles/gui-to-r-merger.md) — A four-product example with and without cost savings.
-
-## Historical mergers and acquisitions
-
-- [Bunge and Viterra](https://oligopod.github.io/antitrust/reference/canola.md)
-- [Tempur Sealy and Mattress Firm](https://oligopod.github.io/vertical/reference/tempurSealy.md) · [Independent check](https://github.com/oligopod/ioverse/blob/main/experiments/case-replication/tempur.md)
-- [JetBlue and Spirit](https://oligopod.github.io/antitrust/reference/jetBlueSpirit.md) · [Independent check](https://github.com/oligopod/ioverse/blob/main/experiments/case-replication/jetblue.md)
-- [Kroger and Albertsons](https://oligopod.github.io/antitrust/reference/krogerAlbertsons.md)
-- [Altria’s 35% stake in JUUL](https://oligopod.github.io/antitrust/reference/altriaJuul.md)
-- [US Sugar and Imperial Sugar](https://oligopod.github.io/antitrust/reference/refinedSugar.md)
-- [Republic and Santek](https://oligopod.github.io/vertical/reference/republicSantek.md) · [Independent check](https://github.com/oligopod/ioverse/blob/main/experiments/case-replication/republic.md)
-- [Eldorado and Caesars](https://oligopod.github.io/financial/reference/casinos.md)
-- [Post and TreeHouse](https://oligopod.github.io/antitrust/reference/cerealBounds.md)
-- [T-Mobile and Sprint](https://oligopod.github.io/antitrust/reference/mobileWireless.md)
-- [Anthem and Cigna](https://oligopod.github.io/antitrust/reference/anthemCigna.md) · [Independent check](https://github.com/oligopod/ioverse/blob/main/experiments/case-replication/anthem.md)
-- [Bazaarvoice and PowerReviews](https://oligopod.github.io/antitrust/reference/procurement.md)
-- [H&R Block and TaxACT](https://oligopod.github.io/antitrust/reference/taxSoftware.md)
-- [Coca-Cola and PepsiCo bottler acquisitions](https://oligopod.github.io/vertical/reference/softDrinks.md) — How does buying a bottler affect the prices of its owner’s brands and Dr Pepper?
-- [InBev and Anheuser-Busch](https://oligopod.github.io/antitrust/reference/inBev.md)
-- [Evanston Northwestern and Highland Park](https://oligopod.github.io/antitrust/reference/evanston.md)
-- [SABMiller and Molson Coors joint venture](https://oligopod.github.io/coordination/reference/millerCoors.md) · [Independent check](https://github.com/oligopod/ioverse/blob/main/experiments/case-replication/miller.md)
-- [Arch Coal and Triton](https://oligopod.github.io/antitrust/reference/archCoal.md)
-- [Pennzoil and Quaker State](https://oligopod.github.io/antitrust/reference/motorOil.md)
-- [Aurora Foods and Log Cabin](https://oligopod.github.io/antitrust/reference/pancakeSyrup.md)
-- [Philadelphia National Bank and Girard Trust](https://oligopod.github.io/antitrust/reference/pnb.md) · [Independent check](https://github.com/oligopod/ioverse/blob/main/experiments/case-replication/pnb.md)
-
-## Hypothetical mergers and ownership changes
-
-- [AT&T and MCI (hypothetical)](https://oligopod.github.io/antitrust/reference/longDistance.md)
-- [Budweiser and Old Style (hypothetical)](https://oligopod.github.io/antitrust/reference/beer.md)
-- [Cable and satellite television](https://oligopod.github.io/vertical/reference/cableTV.md) — What do satellite distributors pay after a cable operator buys a sports network under fixed versus renegotiated contracts?
-- [Labor and product markets](https://oligopod.github.io/vertical/reference/laborNetworks.md) — Can a merger lower wages when the employers sell in separate markets?
-- [Nebraska cattle procurement](https://oligopod.github.io/vertical/reference/spatialBeef.md) — How does common ownership of packing plants affect their bids for cattle in Morrill County?
-
-## Trade and supply networks
-
-- [US steel and aluminum tariffs under Section 232](https://oligopod.github.io/trade/reference/section232.md)
-- [Coal deliveries to two power plants](https://oligopod.github.io/vertical/reference/coalPower.md) — Which plant’s coal bill rises more when a shared supplier raises its price?
-- [Tennessee Valley Authority grid](https://oligopod.github.io/vertical/reference/tvaGrid.md) — How does pumping efficiency at a storage plant affect coal requirements for a fixed volume of electricity deliveries?
-- [Gas and electricity in paper production](https://oligopod.github.io/vertical/reference/paperEnergy.md) — How much of a gas price increase reaches a paper mill through its electricity bill?
-
-## Simulated mergers
-
-- [Merger screens and simulated industry price changes](https://oligopod.github.io/competitiontoolbox/reference/indicboxdata.md)
-
-## Development
-
-- [Development versions and local builds](https://oligopod.github.io/ioverse/tools/)
+- [Case studies](https://oligopod.github.io/ioverse/case-studies.html) — Distinguish historical transactions from hypothetical changes.
+- [Pennzoil and Quaker State](https://oligopod.github.io/antitrust/reference/motorOil.md) — Compare two predictions with the retrospective estimate. All three measure price changes relative to store brands.
+- [Evidence guide](https://oligopod.github.io/ioverse/lean/Evidence.html) — Trace an economic result to its assumptions, proof, code and numerical check.
+- [Independent case replications](https://oligopod.github.io/ioverse/experiments/case-replication/) — See which conclusions depend on modeling assumptions or data choices.
