@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://oligopod.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Oligopod | Industrial Organization and Merger Simulation in R">
-<meta property="og:description" content="Explore merger case studies, simulate policy changes in R, and check the economic identities behind the models.">
+<meta property="og:description" content="Explore case studies, simulate policy changes in R, and check the economics behind the models.">
 <meta property="og:url" content="https://oligopod.github.io/">
 <meta property="og:image" content="https://oligopod.github.io/ioverse/assets/standard-oil.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -20,29 +20,24 @@ header{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:6%;p
 h1,h2{font:normal 2rem/1.13 Georgia,serif;margin:0 0 1rem}h1{font-size:clamp(3rem,9vw,5.8rem);letter-spacing:-.05em}
 figure{margin:0}img{display:block;width:100%;height:auto}figcaption{font-size:.79rem;margin-top:.5rem}
 .start{display:inline-block;padding:.6rem 1rem;background:#075256;color:white;border-radius:.25rem}.start:hover{background:#953a21;color:white}
-section,footer{border-top:1px solid #b5bcb1;padding:1.5rem 0}section p{margin:.6rem 0}strong{font-weight:600}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1.25rem}footer{border-top:1px solid #b5bcb1}strong{font-weight:600}
 @media(max-width:680px){header{display:block;padding:2rem 0}figure{margin:1.5rem auto 0;max-width:22rem}nav{gap:.5rem 1rem}}
 </style>
 </head>
 <body>
-<nav aria-label="Main"><a href="/ioverse/">Package guide</a><a href="/ioverse/case-studies.html">Merger case studies</a><a href="/ioverse/lean/">Economic proofs</a><a href="https://github.com/oligopod">GitHub</a></nav>
+<nav aria-label="Main"><a href="/ioverse/">Package guide</a><a href="/ioverse/case-studies.html">Case studies</a><a href="/ioverse/lean/">Economic proofs</a><a href="https://github.com/oligopod">GitHub</a></nav>
 <main>
 <header>
 <div><h1>Oligopod</h1>
 <h2>Industrial organization and merger simulation in R</h2>
 <p>Would entry offset a merger’s effect on prices? Who bears a tariff after two suppliers merge?</p>
-<p>Start with an observed market. Use the seven open-source R packages in the <strong>ioverse</strong> to compare prices, quantities, profits and consumer welfare across scenarios.</p>
-<a class="start" href="/ioverse/#install-from-r-universe">Install the packages</a></div>
+<p>Use the seven open-source R packages in the <strong>ioverse</strong> to compare prices, profits and consumer welfare across scenarios.</p>
+<div class="actions"><a class="start" href="/ioverse/#install-from-r-universe">Install the packages</a>
+<a href="/competitiontoolbox/articles/gui-to-r-merger.html">Interactive app guide</a></div></div>
 <figure><img src="/ioverse/assets/standard-oil.jpg" alt="Standard Oil depicted as an octopus with its arms around industries and government buildings">
 <figcaption>Udo J. Keppler, <a href="https://www.loc.gov/item/2001695241/"><em>Next!</em></a>, Puck, 1904. Library of Congress.</figcaption></figure>
 </header>
-<section><h2>Explore a market</h2>
-<p>Choose a <a href="/ioverse/case-studies.html">merger case study</a> for the data, sources and an R example, or use <a href="/competitiontoolbox/">competitiontoolbox</a> to explore a merger interactively.</p>
-<p>Model horizontal mergers with <a href="/antitrust/">antitrust</a>, coordinated conduct with <a href="/coordination/">coordination</a> and supply chains with <a href="/vertical/">vertical</a>.</p>
-<p>Study tariffs and quotas with <a href="/trade/">trade</a>, financing constraints with <a href="/financial/">financial</a> and uncertainty about firm conduct with <a href="/antitrustBayes/">antitrustBayes</a>.</p></section>
-<section><h2>Check the economics</h2>
-<p>Read the <a href="/ioverse/lean/">Lean proofs</a> of selected economic identities and the <a href="/ioverse/ci/">numerical checks</a> of their implementation in R.</p></section>
 </main>
-<footer><a href="https://oligopod.r-universe.dev/packages">Published versions</a><a href="https://oligopod.r-universe.dev/builds">Build status</a><a href="https://github.com/oligopod/ioverse/issues">Report an issue</a></footer>
+<footer><a href="/ioverse/ci/">Numerical checks</a><a href="https://oligopod.r-universe.dev/packages">Published versions</a><a href="https://github.com/oligopod/ioverse/issues">Report an issue</a></footer>
 </body>
 </html>
