@@ -28,6 +28,8 @@ h3{font:normal 1.38rem/1.25 Georgia,serif;margin:0 0 .55rem}
 .columns{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem 2rem;font-size:1rem}
 .columns p,section p:last-child{margin:0}
 .columns p{margin-bottom:.5rem}
+#validation h3{text-wrap:balance}
+@media(min-width:801px){#validation .columns>div{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0}}
 .scenarios{list-style:none;margin:0;padding:0}.scenarios li+li{margin-top:.35rem}
 section h2{margin-bottom:1.3rem}
 .more{display:block;width:fit-content;margin-top:1.25rem}
@@ -67,7 +69,7 @@ section h2{margin-bottom:1.3rem}
   <div class="columns">
     <article>
       <h3><a href="/antitrust/reference/motorOil.html">Pennzoil and Quaker State</a></h3>
-      <p>Researchers estimate that Quaker State’s price rose 8% relative to store brands. Using two estimates of <a href="/ioverse/case-studies.html">buyers’ price sensitivity</a>, the model predicts an increase of up to 17%.</p>
+      <p>Researchers estimate that Quaker State’s price rose 8% relative to store brands. Using two estimates of <a href="/antitrust/reference/motorOil.html#details">buyers’ price sensitivity</a>, the model predicts an increase of up to 17%.</p>
     </article>
     <article>
       <h3><a href="/antitrust/reference/pnb.html">Philadelphia National Bank</a></h3>
@@ -87,18 +89,22 @@ section h2{margin-bottom:1.3rem}
 </section>
 <section id="validation">
   <h2>How we check the results</h2>
+  <p>A credible simulation requires sound economic reasoning, correct implementation and a clear understanding of which assumptions drive the results.</p>
   <div class="columns">
     <div>
-      <h3><a href="/ioverse/lean/">Economic proofs</a></h3>
-      <p>We use Lean to verify that selected formulas follow from their assumptions. One example gives the cost savings needed to remove the incentive to raise prices after a merger.</p>
+      <h3>Is the mathematics correct?</h3>
+      <p>We use Lean, a computer-assisted proof system, to verify that selected economic results follow from their assumptions. For example, we prove when cost savings eliminate the incentive to raise prices after a merger.</p>
+      <a href="/ioverse/lean/">Explore the mathematical proofs →</a>
     </div>
     <div>
-      <h3><a href="/ioverse/ci/#numerical-checks">Numerical checks</a></h3>
-      <p>We put those savings into the R model, solve again and check whether the original prices return. In the <a href="/antitrust/articles/Workflow.html">three-firm example</a>, restoring just one price still leaves consumers worse off.</p>
+      <h3>Does the software implement the mathematics correctly?</h3>
+      <p>We compare the software’s predictions with independently calculated results. For example, we apply the cost savings derived above and check whether the simulation recovers the original prices.</p>
+      <a href="/ioverse/ci/#numerical-checks">Explore the numerical checks →</a>
     </div>
     <div>
-      <h3><a href="/ioverse/experiments/case-replication/">Independent replications</a></h3>
-      <p>We reconstruct results from case data and vary key assumptions to see which conclusions hold up. For PNB, we vary account quality, which includes features such as branch access and service, while letting banks adjust rates.</p>
+      <h3>How sensitive are the conclusions to the assumptions?</h3>
+      <p>We independently reproduce selected case studies and vary their assumptions. In the Philadelphia bank merger, estimated annual depositor losses range from $2.4 million to $11.9 million depending on the accounts the merged bank offers.</p>
+      <a href="/ioverse/experiments/case-replication/">Explore the case replications →</a>
     </div>
   </div>
   <a class="more" href="/ioverse/lean/Evidence.html">Trace a result from proof to code →</a>
