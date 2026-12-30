@@ -28,6 +28,7 @@ h3{font:normal 1.38rem/1.25 Georgia,serif;margin:0 0 .55rem}
 .columns{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem 2rem;font-size:1rem}
 .columns p,section p:last-child{margin:0}
 .columns p{margin-bottom:.5rem}
+.scenarios{list-style:none;margin:0;padding:0}.scenarios li+li{margin-top:.35rem}
 section h2{margin-bottom:1.3rem}
 .more{display:block;width:fit-content;margin-top:1.25rem}
 @media(max-width:800px){.columns{grid-template-columns:1fr;gap:1.25rem}h3{margin-bottom:.25rem}}
@@ -70,7 +71,12 @@ section h2{margin-bottom:1.3rem}
     </article>
     <article>
       <h3><a href="/antitrust/reference/pnb.html">Philadelphia National Bank</a></h3>
-      <p>Would a single deposit account retain the appeal of both banks’ offerings? If it does, <a href="/ioverse/experiments/case-replication/pnb.html">estimated annual losses to depositors</a> fall from $11.9 million to $2.4 million.</p>
+      <p>How much would depositors <a href="/ioverse/experiments/case-replication/pnb.html">lose each year</a> if PNB and Girard merged?</p>
+      <ul class="scenarios">
+        <li><strong>$2.8 million</strong> if both accounts remain.</li>
+        <li><strong>$11.9 million</strong> if one account matches PNB’s existing quality.</li>
+        <li><strong>$2.4 million</strong> if one higher-quality account draws as much in deposits as both together at the same rate.</li>
+      </ul>
     </article>
     <article>
       <h3><a href="/vertical/reference/republicSantek.html">Republic and Santek</a></h3>
@@ -92,7 +98,7 @@ section h2{margin-bottom:1.3rem}
     </div>
     <div>
       <h3><a href="/ioverse/experiments/case-replication/">Independent replications</a></h3>
-      <p>We reconstruct results from case data and vary key assumptions to see which conclusions hold up. For example, the bank data alone cannot tell us how customers would value a merged account.</p>
+      <p>We reconstruct results from case data and vary key assumptions to see which conclusions hold up. For PNB, we vary account quality, which includes features such as branch access and service, while letting banks adjust rates.</p>
     </div>
   </div>
   <a class="more" href="/ioverse/lean/Evidence.html">Trace a result from proof to code →</a>
